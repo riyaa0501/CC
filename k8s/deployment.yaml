@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: ml-pipeline-deployment
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: ml-pipeline
+
+  template:
+    metadata:
+      labels:
+        app: ml-pipeline
+
+    spec:
+      containers:
+      - name: ml-pipeline
+        image: riyap2005/ml-pipeline:v1
+
+        imagePullPolicy: Always
+
+        ports:
+        - containerPort: 5000
