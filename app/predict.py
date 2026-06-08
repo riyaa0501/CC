@@ -11,7 +11,7 @@ encoders = joblib.load("model/encoders.pkl")
 
 @app.route("/")
 def home():
-    return "Bank Marketing Prediction API is Running!"
+    return "Bank Marketing API Version 2"
 
 
 @app.route("/predict", methods=["POST"])
