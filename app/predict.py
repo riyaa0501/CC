@@ -11,6 +11,7 @@ encoders = joblib.load("model/encoders.pkl")
 
 @app.route("/")
 def home():
+    # Demo change for CI/CD pipeline
     return "Bank Marketing API Version 2"
 
 
